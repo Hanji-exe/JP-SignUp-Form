@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image" href="/logo2.png" />
+    <link rel="stylesheet" href="src/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PUP LOGIN</title>
+  </head>
+  <body class="main-cont">
+
+    <div class="bg">
+      <img src="/pylonbg.png" alt="Campus Background" class="bg-image">
+      <div class="overlay"></div>
+    </div>
+
+        <div class="text-leftcont">
+          <h1> Welcome, Iskolar! </h1>
+          <p>  For Pupians, By Pupians </p>
+        </div>
+
+         <!-- LOGIN Form -->
+        <div class="form-rightcont">
+          
+          <form class="form" id="form">
+            <img src="logo1.webp" alt="PUP Logo">
+            <h2>Login</h2>
+
+            <div class="form-control">
+              <label for="email">Email</label>
+              <input type="text" id="email" placeholder="Email" />
+            </div>
+
+            <div class="form-control">
+              <label for="password">Password</label>
+              <input type="password" id="password" placeholder="Enter password" />
+            </div>
+
+             <a href="#" class="forgot-password">Forgot Password?</a>
+
+            <button class = "button" type="signin">Sign In</button>
+            <button class = "button webmail" type="webmail">Sign In using University Webmail</button>
+            <p class="register-text"> Don't have an account? 
+              <a href="#" id="sign-up">Sign Up Now</a> 
+            </p>
+          </form>
+        </div>
+
+        <!-- SIGN UP Form -->
+        <div class="signup-container" id="signup-container" style="display:none;">
+          <img src="logo1.webp" alt="PUP Logo">
+          <h2 class="signup-title">SIGN UP REGISTRATION</h2>
+          <div class="form-group">
+            <label for="given-name">First Name</label>
+            <input type="text" id="given-name" placeholder="First Name">
+          </div>
+          <div class="form-group">
+            <label for="surname">Surname</label>
+            <input type="text" id="surname" placeholder="Last Name">
+          </div>
+          <div class="form-group">
+            <label for="email-signup">Email</label>
+            <input type="email" id="email-signup" placeholder="Email">
+          </div>
+          <div class="form-group">
+            <label for="address">Address</label>
+            <input type="text" id="address" placeholder="Address">
+          </div>
+          <div class="form-group">
+            <label for="college">College Department</label>
+            <input type="text" id="college" placeholder="Enter College Department">
+          </div>
+          <button class="button" id="signup-btn">Sign Up</button>
+          <button class="button webmail" id="signup-webmail">Sign up using University Webmail</button>
+          <p class="register-text">Already have an account? <a href="#" id="back-to-login">Sign In</a></p>
+        </div>
+
+        <footer class="footer"> 
+          <p>By using this service, you understood and agree to the PUP Online 
+            <a href="#">Services Terms of Use</a> and 
+            <a href="#">Privacy Statement</a>
+          </p>
+        </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
